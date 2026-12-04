@@ -1,5 +1,11 @@
 # FilmPicker - Buscador de Películas (React)
 
+## 🌐 Web publicada
+
+**https://film-picker-five.vercel.app**
+
+Desplegada en Vercel: se actualiza automáticamente con cada `git push` a `main`.
+
 ## Autores
 - **Álvaro Muñoz Martínez**
 - **Juan Diego Borrego Ramos**
